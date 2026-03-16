@@ -1,8 +1,7 @@
 # AI Doc Analyzer 2 🚀
 
 AI Doc Analyzer 2 is a sophisticated full-stack application designed to help students and researchers distill complex, high-volume documentation into clear, understandable insights. By leveraging OpenAI's GPT-4o, the tool transforms dense theoretical materials (up to hundreds of pages) into concise, 1-page numbered summaries.
-
-![Dashboard Preview](https://via.placeholder.com/1200x600?text=AI+Doc+Analyzer+Dashboard) *Note: Replace with actual screenshot before pushing to GitHub*
+
 
 ## ✨ Features
 
